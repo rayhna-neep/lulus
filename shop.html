@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lulu’s Closet</title>
+  <meta name="description" content="Lulu’s Closet: Trendy outfits, timeless basics, and statement pieces for your wardrobe.">
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lulu's closet</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a class="brand" href="#">Lulu's closet</a>
+
+            <button class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+                <form class="search-form">
+                    <input type="text" placeholder="Search">
+                    <button type="submit">Search</button>
+                </form>
+
+                <div class="nav-buttons">
+                    <button class="account"><i class="fa-solid fa-user"></i> Account</button>
+                    <button class="cart"><i class="fa-solid fa-cart-shopping"></i> Cart
+                        <span class="badge">3</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+<script>
+    // Burger menu toggle
+    const burger = document.getElementById('burger');
+    const navLinks = document.getElementById('nav-links');
+
+    burger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>
+
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <h1>Welcome to Lulu’s Closet</h1>
+      <p>"Because your closet deserves some love." Trendy outfits, timeless basics, and statement pieces you'll wear on repeat.</p>
+      <a href="#products" class="btn primary">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Product Section -->
+  <section id="products" class="products">
+    <div class="container">
+      <h2>Our Closet</h2>
+      <div class="grid">
+        <!-- Product Card -->
+        <div class="card">
+          <i class="fa-regular fa-heart heart-icon"></i>
+          <img src="one.jpg" alt="Étoile Silk Blouse">
+          <div class="card-body">
+            <h5>Étoile Silk Blouse</h5>
+            <p>Crafted from flowing silk, this blouse captures subtle elegance with a timeless drape.</p>
+            <div class="card-footer">
+              <span>$120</span>
+              <a href="#" class="btn small primary"><i class="fas fa-shopping-cart"></i> Shop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <i class="fa-regular fa-heart heart-icon"></i>
+          <img src="two.jpg" alt="Verona Tailored Trousers">
+          <div class="card-body">
+            <h5>Verona Tailored Trousers</h5>
+            <p>High-waisted trousers with a perfect tailored cut, designed to elongate the silhouette.</p>
+            <div class="card-footer">
+              <span>$230</span>
+              <a href="#" class="btn small primary"><i class="fas fa-shopping-cart"></i> Shop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <i class="fa-regular fa-heart heart-icon"></i>
+          <img src="three.jpg" alt="Maison Noir Blazer">
+          <div class="card-body">
+            <h5>Maison Noir Blazer</h5>
+            <p>Structured yet feminine, this blazer redefines power dressing with sleek lines and a luxurious finish.</p>
+            <div class="card-footer">
+              <span>$190</span>
+              <a href="#" class="btn small primary"><i class="fas fa-shopping-cart"></i> Shop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <i class="fa-regular fa-heart heart-icon"></i>
+          <img src="four.jpg" alt="Lumière Heels">
+          <div class="card-body">
+            <h5>Lumière Heels</h5>
+            <p>Minimalist leather heels with a soft sheen, bringing understated glamour to every step.</p>
+            <div class="card-footer">
+              <span>$80</span>
+              <a href="#" class="btn small primary"><i class="fas fa-shopping-cart"></i> Shop</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container footer-container">
+      <div>
+        <h5>Lulu’s Closet</h5>
+        <p>Curated fashion that makes you feel confident and beautiful.</p>
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <p>Subscribe to receive updates, exclusive deals, and more.</p>
+        <form class="newsletter">
+          <input type="email" placeholder="Enter your email">
+          <button type="submit" class="btn primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Lulu’s Closet. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
